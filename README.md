@@ -110,4 +110,4 @@ constraints, joins, and queries. freeCodeCamp certified.
 
 I reply fast.
 
-![snake](https://raw.githubusercontent.com/bnyange/bnyange/output/github-snake.svg)
+
